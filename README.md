@@ -1,6 +1,6 @@
 # Plyline Slicer – printer presets
 
-Vendor preset packages for [Plyline Slicer](https://github.com/damian5602/plyline): printers,
+Vendor preset packages for [Plyline Slicer](https://github.com/Plyline/Plyline-Slicer): printers,
 filaments and print processes for 69 printer manufacturers plus the generic presets.
 
 Plyline downloads these packages from the **releases** of this repository – you choose the

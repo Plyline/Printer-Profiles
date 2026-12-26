@@ -2,7 +2,7 @@ Plyline Slicer – printer presets
 Copyright (C) 2026 Damian Owczarek <dowczarek@proton.me>
 
 This repository holds the vendor preset packages used by Plyline Slicer
-(https://github.com/damian5602/plyline). It is distributed under the GNU Affero
+(https://github.com/Plyline/Plyline-Slicer). It is distributed under the GNU Affero
 General Public License version 3 (see LICENSE).
 
 The vendor preset packages in profiles/ (every folder except profiles/generic)
